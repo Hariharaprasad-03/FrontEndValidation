@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms-frontend validation</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <article class="total_container">
+        <div class="leftside">
+            <h1>Welcome</h1>
+
+            <div class="navicon">
+                
+                <a href=""><i class="fab fa-google"></i></a>
+                <a href=""><i class="fab fa-linkedin"></i></a>
+               
+            </div>
+            <div class="para">
+                <p style="font-size: 20 px;">Welcome back! Let’s continue where you left off.</p>
+            </div>
+            <div class="btn-box">
+                <a href="#">Log in</a>
+            </div>
+        </div>
+
+        <div class="formside">
+
+            <center><h1>CREATE ACCOUNT</h1></center>
+            
+            <form action="" id="form" >
+                
+                <div class="input-group">
+                    <div class="lab">
+                        <label for="username">Username</label>
+                        <div class="error"></div>
+                    </div>
+                    
+                    <input type="text" id="username" placeholder="Username">
+                    
+                </div>
+
+                 <div class="input-group">
+                    <div class="lab">
+                        <label for="email">Email</label>
+                        <div class="error"></div>
+                    </div>
+                    
+                    <input type="text" id="email" placeholder="example@gmail.com" >
+                    <div class="success"></div>
+                </div>
+
+                 <div class="input-group">
+                    <div class="lab">
+                        <label for="username">Adhar</label>
+                        <div class="error"></div>
+                    </div>
+                    
+                    <input type="text" id="aadhar" placeholder="Enter Aadhar number" >
+                    
+                </div>
+
+                 <div class="input-group">
+                    <div class="lab">
+                        <label for="username">Password</label>
+                         <div class="error"></div>
+                    </div>
+                    
+                    <input type="password" id="password" placeholder="[A-Z ,a-z,1-9 ,!-*]">
+                   
+                </div>
+
+                 <div class="input-group">
+                    <div class="lab">
+                        <label for="confirm_password">Confirm password</label>
+                        <div class="error"></div>
+                    </div>
+                    
+                    <input type="password" id="confirm_password" placeholder="retype password" >
+                    
+                </div>
+
+                <button type="submit">Sign Up</button>
+
+    
+
+           </form>
+
+        </div>
+   </article>
+    
+</body>
+</html>
